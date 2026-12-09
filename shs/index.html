@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Examination Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <div class="logo">SR</div>
+        <div>
+            <h1>Student Result Portal</h1>
+            <p>Examination Management System</p>
+        </div>
+    </header>
+
+    <section class="input-card">
+
+        <h2>Student Information</h2>
+        <p class="subtitle">Enter student details and subject marks</p>
+
+        <label>Student Name</label>
+        <input type="text" id="studentName"
+               placeholder="Enter student full name"
+               autocomplete="off">
+
+        <h3>Subject Marks</h3>
+
+        <div class="subject-grid">
+
+            <div class="field">
+                <label>Mathematics</label>
+                <input id="subject1" type="text" placeholder="Enter marks / ABSENT">
+            </div>
+
+            <div class="field">
+                <label>Physics</label>
+                <input id="subject2" type="text" placeholder="Enter marks / ABSENT">
+            </div>
+
+            <div class="field">
+                <label>Chemistry</label>
+                <input id="subject3" type="text" placeholder="Enter marks / ABSENT">
+            </div>
+
+            <div class="field">
+                <label>English</label>
+                <input id="subject4" type="text" placeholder="Enter marks / ABSENT">
+            </div>
+
+            <div class="field">
+                <label>Computer Science</label>
+                <input id="subject5" type="text" placeholder="Enter marks / ABSENT">
+            </div>
+
+            <div class="field">
+                <label>Electronics</label>
+                <input id="subject6" type="text" placeholder="Enter marks / ABSENT">
+            </div>
+
+        </div>
+
+        <button class="generate-btn" onclick="calculateResult()">
+            Generate Results
+        </button>
+
+    </section>
+
+    <section class="result-card" id="resultSection">
+
+        <div class="result-heading">
+            <div>
+                <h2>Examination Results</h2>
+                <p>Student performance report</p>
+            </div>
+            <span class="report-tag">RESULT REPORT</span>
+        </div>
+
+        <div class="student-info">
+            <span>Student Name</span>
+            <strong id="displayName"></strong>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                        <th>Grade</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="resultBody"></tbody>
+            </table>
+        </div>
+
+        <div class="summary-grid">
+            <div class="summary-item">
+                <span>Total Marks</span>
+                <strong id="totalMarks"></strong>
+            </div>
+
+            <div class="summary-item" id="percentageRow">
+                <span>Percentage</span>
+                <strong id="percentage"></strong>
+            </div>
+
+            <div class="summary-item">
+                <span>Overall Grade</span>
+                <strong id="overallGrade"></strong>
+            </div>
+        </div>
+
+        <div class="final-result" id="finalResultBox">
+            <span>FINAL RESULT</span>
+            <h2 id="finalResult"></h2>
+            <p id="resultMessage"></p>
+        </div>
+
+    </section>
+
+    <footer>
+        Student Examination Management System
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
